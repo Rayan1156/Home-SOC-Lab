@@ -72,7 +72,7 @@ home-soc-lab/
 ### Completed
 
 * [x] GitHub repository created
-* [ ] SOC server deployed
+* [x] SOC server deployed
 * [ ] Wazuh installed
 * [ ] Windows endpoint deployed
 * [ ] Endpoint telemetry configured
